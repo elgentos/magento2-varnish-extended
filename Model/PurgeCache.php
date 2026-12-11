@@ -55,6 +55,7 @@ class PurgeCache extends \Magento\CacheInvalidate\Model\PurgeCache
         );
         $this->logger = $logger;
         $this->varnishExtendedConfig = $varnishExtendedConfig;
+        $this->maxHeaderSize = $maxHeaderSize;
     }
 
     /**
